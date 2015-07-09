@@ -1,0 +1,1 @@
+Add ability to sniff staging tables to make sure client hasn't modified core table columns, will allow custom columns, but most have core columns
