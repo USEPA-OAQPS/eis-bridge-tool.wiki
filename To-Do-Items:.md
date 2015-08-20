@@ -1,1 +1,2 @@
-Add ability to sniff staging tables to make sure client hasn't modified core table columns, will allow custom columns, but most have core columns
+- Add ability to sniff staging tables to make sure client hasn't modified core table columns, will allow custom columns, but most have core columns
+- Ability to limit field values to 255 during import, currently get 3163, -2146825125 error, maybe we just need to prompt with error and line
